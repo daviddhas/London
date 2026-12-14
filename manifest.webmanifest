@@ -1,6 +1,6 @@
 {
- "name": "London & King's Indian",
- "short_name": "London KID",
+ "name": "Opening Trainer",
+ "short_name": "Openings",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
